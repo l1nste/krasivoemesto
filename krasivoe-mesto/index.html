@@ -725,7 +725,6 @@ h2.title::after{content:"";display:block;width:64px;height:2px;margin-top:20px;b
       </a>
     </div>
   </div>
-  <div class="svc-float ph ph-2" aria-hidden="true"><span class="face c" style="background-size:160.0% auto;background-position:50.0% 0.0%;aspect-ratio:800/410"></span></div>
 </section>
 
 <div class="ticker dk rev" aria-hidden="true"><div>Косметология <i>✦</i> Карбоновый пилинг <i>✦</i> Лазерная эпиляция <i>✦</i> Перманентный макияж <i>✦</i> Удаление тату и татуажа <i>✦</i> Массаж <i>✦</i> SPA-ритуалы <i>✦</i> Китайская медицина <i>✦</i> Косметология <i>✦</i> Карбоновый пилинг <i>✦</i> Лазерная эпиляция <i>✦</i> Перманентный макияж <i>✦</i> Удаление тату и татуажа <i>✦</i> Массаж <i>✦</i> SPA-ритуалы <i>✦</i> Китайская медицина <i>✦</i> </div></div>
@@ -987,9 +986,6 @@ $$(".spec-photo,.acell.ph,.icard,.story-img").forEach(el=>{el.addEventListener("
 /* подсветка плиток прайса за курсором */
 $$(".tile").forEach(t=>t.addEventListener("mousemove",e=>{const r=t.getBoundingClientRect();t.style.setProperty("--mx",(e.clientX-r.left)+"px");t.style.setProperty("--my",(e.clientY-r.top)+"px");}));
 
-/* круг-картинка за курсором над списком направлений */
-const fl=$(".svc-float");
-$$(".svc").forEach(s=>{s.addEventListener("mouseenter",()=>fl.classList.add("on"));s.addEventListener("mouseleave",()=>fl.classList.remove("on"));s.addEventListener("mousemove",e=>{fl.style.left=e.clientX+"px";fl.style.top=e.clientY+"px";});});
 /* искры за курсором */
 const sparks=Array.from({length:14},()=>{const d=document.createElement("span");d.className="spark";document.body.appendChild(d);return d;});
 let si=0,lastT=0;
